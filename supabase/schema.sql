@@ -1,0 +1,2 @@
+-- Cole aqui o esquema do pacote FitFocus_MVP_Pack.zip (FitFocus_DB_Schema.sql)
+-- Dica: após criar o projeto, rode este SQL no SQL Editor.
